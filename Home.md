@@ -13,7 +13,7 @@ Super cool wiki by the Bo$$ 💯
 ### [Class](Class)
 > An extensible template for creating objects, providing initial values for state and implementations of behavior. 
 
-### [Class Variable](Class Variable)
+### Class Variable
 > A variable that exists in every object of that specific class.
 
 ### [Composition](Composition)
@@ -29,7 +29,7 @@ Super cool wiki by the Bo$$ 💯
 ### [Friends](Friends)
 > The friend declaration appears in a class body and grants a function or another class access to private and protected members of the class where the friend declaration appears. It is sometimes useful to allow a particular class to access private members of other class.
 
-###[Inheritance](Inheritance)
+### [Inheritance](Inheritance)
 > The transfer of the characteristics of a class to other classes that are derived from it. 
 
 ### [Instance Variable](Instance Variable)
