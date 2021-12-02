@@ -1,5 +1,5 @@
-# Attributes / Properties
-> A specification that defines a property of an object, element, or file. A property is a special sort of class member, intermediate in functionality between a field and a method.
+# Attributes
+> A specification that defines a property of an object, element, or file.
 
 Attributes are one of the key features of modern C++ which allows the programmer to specify additional information to the compiler to enforce constraints(conditions), optimize certain pieces of code or do some specific code generation. In simple terms, an attribute acts as an annotation or a note to the compiler which provides additional information about the code for optimization purposes and enforcing certain conditions on it. Introduced in C++11, they have remained one of the best features of C++ and are constantly being evolved with each new version of C++.
 
@@ -25,6 +25,29 @@ int f(int i)[[expects:i > 0]]
 	// Code
 }
 ```
+***
+# Properties 
+>  A property is a special sort of class member, intermediate in functionality between a field and a method.
+
+Unfortunately, C++ does not natively support properties. Properties in C++ involve writing out each function for each setter and getter.
+
+```cpp
+private: 
+ 	int x; 
+public:  
+ 	int getX()
+ 	{
+  		return x;
+  	}
+   	void setX(int value) 
+   	{
+   		x = value;
+        }    
+```
+
+
+
 
 Source:
-https://www.geeksforgeeks.org/attributes-in-c/
+1. https://www.geeksforgeeks.org/attributes-in-c/
+2. https://www.codeproject.com/Articles/118921/C-Properties
