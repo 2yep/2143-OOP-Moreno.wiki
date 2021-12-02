@@ -3,7 +3,7 @@ Super cool wiki by the Bo$$ 💯
 
 
 ***
-### Abstraction
+### [Abstraction](Abstraction)
 > A mechanism and practice to reduce and factor out details sot hat one can focus on few concepts at a time.
 
 ### Attributes / Properties
